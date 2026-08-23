@@ -17,6 +17,17 @@ The project focuses on whether preference optimization improves response quality
 * Safety/Harmlessness
 * Clarity & Conciseness
 * Tone & Helpfulness
+## Dataset & Data Source
+
+The data used for SFT and subsequent DPO fine-tuning was derived from the **Context-Aware Medical Chatbot** project. The dataset contains medical-domain prompts and corresponding response data used to develop and evaluate the models.
+
+For this project, the data was used as the foundation for:
+
+* Supervised Fine-Tuning (SFT)
+* Preference-based optimization using DPO
+* SFT vs DPO response comparison using an LLM-as-a-Judge evaluation setup
+
+The original Context-Aware Medical Chatbot project provides the broader medical-domain data and application context, while this repository focuses specifically on **LLM fine-tuning, preference alignment, and evaluation**.
 
 ## Models
 
