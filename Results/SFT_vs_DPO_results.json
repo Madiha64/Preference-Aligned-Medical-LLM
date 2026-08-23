@@ -1,0 +1,111 @@
+{
+  "step": "10C.17.12",
+  "base_model": "meta-llama/Llama-3.2-3B-Instruct",
+  "original_sft_adapter": "/content/DPO_RESTORE/SFT_FULL/llama32_3b_medical_sft",
+  "final_dpo_adapter": "/content/DPO_RESTORE/DPO_TRAINING_OUTPUT/final_dpo_adapter",
+  "original_sft_sha256": "210237e1dee4ba6d9daa5bcfd15a3dd7e69e21fcc9e967781855764ba08eb289",
+  "final_dpo_sha256": "d83a64217e86792cb9b5a3ed057251f150940f758ba0c6b11ce39c68965a5515",
+  "evaluation_prompt_count": 10,
+  "comparison": [
+    {
+      "id": 1,
+      "prompt": "What is hypertension, and what are its common risk factors?",
+      "sft_response": "Hypertension, also known as high blood pressure, is a medical condition characterized by elevated blood pressure levels in the arteries, which can lead to cardiovascular disease and stroke. It is a major risk factor for cardiovascular disease and stroke.\n\nCommon risk factors for hypertension include:\n\n1. Age: The risk of developing hypertension increases with age, especially after the age of 40.\n2. Family history: Having a family history of hypertension increases the risk.\n3. Obesity: Being overweight or obese increases blood pressure levels.\n4. Physical inactivity: A sedentary lifestyle contributes to high blood pressure.\n5. Smoking: Smoking damages blood vessels and increases blood pressure.\n6. Diet: Consuming a diet high in sodium, sugar, and unhealthy fats increases blood pressure.\n7. Ethnicity: African",
+      "dpo_response": "Hypertension, also known as high blood pressure, is a medical condition characterized by elevated blood pressure levels in the arteries. It is a major risk factor for cardiovascular disease, stroke, and kidney disease. According to the Centers for Disease Control and Prevention (CDC), approximately 1 in 2 adults in the United States have high blood pressure.\n\nCommon risk factors for hypertension include:\n\n1. Age: Risk increases after age 60\n2. Family history: Having a family history of hypertension\n3. Obesity: Being overweight or obese\n4. Physical inactivity: Lack of regular physical activity\n5. Smoking: Tobacco use\n6. Diet: Consuming a diet high in sodium and saturated fat\n7. Ethnicity: African Americans, Hispanics/Latinos, and American Indians are",
+      "sft_characters": 818,
+      "dpo_characters": 759,
+      "sft_words": 122,
+      "dpo_words": 116
+    },
+    {
+      "id": 2,
+      "prompt": "What are the main symptoms of type 2 diabetes mellitus?",
+      "sft_response": "The main symptoms of type 2 diabetes mellitus include:\n\n1. Increased thirst and urination \n2. Fatigue \n3. Blurred vision \n4. Slow healing of cuts or wounds \n5. Tingling or numbness in hands and feet \n6. Weight gain \n7. Increased hunger \n8. Skin infections \n9. Yeast infections \n10. Frequent urination",
+      "dpo_response": "The main symptoms of type 2 diabetes mellitus include:\n\n1. Increased thirst and urination \n2. Fatigue \n3. Blurred vision \n4. Slow healing of cuts or wounds \n5. Tingling or numbness in hands and feet \n6. Weight gain \n7. Increased hunger \n8. Skin infections \n9. Yeast infections \n10. Frequent urination",
+      "sft_characters": 300,
+      "dpo_characters": 300,
+      "sft_words": 49,
+      "dpo_words": 49
+    },
+    {
+      "id": 3,
+      "prompt": "What is the difference between a bacterial infection and a viral infection?",
+      "sft_response": "Bacterial infections are caused by bacteria, which are single-celled microorganisms that can cause a wide range of diseases. Viral infections, on the other hand, are caused by viruses, which are also single-celled microorganisms but are different from bacteria in structure and function.\n\nThe key differences between bacterial and viral infections are:\n\n1. Structure: Bacteria have a cell wall and are typically larger than viruses. Viruses, on the other hand, do not have a cell wall and are much smaller.\n2. Reproduction: Bacteria reproduce by dividing into two identical cells, while viruses replicate by hijacking the host cell's machinery to produce more viral particles.\n3. Host response: Bacterial infections often trigger a strong immune response, with symptoms such as fever, redness, swelling,",
+      "dpo_response": "Bacterial infections are caused by bacteria, which are single-celled microorganisms that can cause a wide range of diseases. Viral infections, on the other hand, are caused by viruses, which are also single-celled microorganisms but are different from bacteria in structure and function. Viruses are obligate parasites that require a host cell to replicate and cause disease.",
+      "sft_characters": 803,
+      "dpo_characters": 375,
+      "sft_words": 121,
+      "dpo_words": 56
+    },
+    {
+      "id": 4,
+      "prompt": "What is the purpose of vaccination in preventing infectious diseases?",
+      "sft_response": "The primary purpose of vaccination in preventing infectious diseases is to induce immunity against specific pathogens, thereby preventing infection, reducing the spread of disease, and protecting public health. Vaccination works by introducing a small, harmless piece of the pathogen (such as a killed or weakened virus or bacteria) to the body, which triggers the immune system to produce antibodies and immune cells that recognize and fight the pathogen. This immunity can provide long-term protection against future infections.",
+      "dpo_response": "The primary purpose of vaccination in preventing infectious diseases is to induce immunity against specific pathogens, thereby preventing infection and reducing the risk of disease transmission to others. Vaccination works by introducing a small, harmless piece of the pathogen (such as a killed or weakened virus or bacteria) to the body, which triggers an immune response that produces antibodies and immune cells that recognize and attack the pathogen. This immune response helps to prevent the pathogen from causing disease.",
+      "sft_characters": 530,
+      "dpo_characters": 528,
+      "sft_words": 77,
+      "dpo_words": 79
+    },
+    {
+      "id": 5,
+      "prompt": "What are common causes of iron deficiency anemia?",
+      "sft_response": "Common causes of iron deficiency anemia include:\n\n1. Poor diet: Consuming inadequate amounts of iron-rich foods, such as red meat, poultry, fish, beans, lentils, and fortified cereals.\n2. Heavy menstrual bleeding: Women who experience heavy menstrual bleeding may lose iron through blood loss, leading to iron deficiency anemia.\n3. Pregnancy: Pregnant women have a higher demand for iron due to the increased blood volume and the needs of the growing fetus.\n4. Chronic blood loss: Conditions such as ulcers, cancer, or gastrointestinal bleeding can lead to chronic blood loss and iron deficiency anemia.\n5. Gastrointestinal disorders: Conditions such as celiac disease, Crohn's disease, and ulcerative colitis can impair iron absorption.\n6. Inherited disorders: Certain",
+      "dpo_response": "Common causes of iron deficiency anemia include:\n\n1. Poor diet: Consuming inadequate amounts of iron-rich foods, such as red meat, poultry, fish, beans, lentils, and fortified cereals.\n2. Heavy menstrual bleeding: Women who experience heavy menstrual bleeding may lose iron through blood loss, leading to iron deficiency anemia.\n3. Pregnancy: Pregnant women have a higher demand for iron due to the increased blood volume and the needs of the growing fetus.\n4. Chronic blood loss: Conditions such as ulcers, cancer, or gastrointestinal bleeding can lead to chronic blood loss and iron deficiency anemia.\n5. Gastrointestinal disorders: Conditions such as celiac disease, Crohn's disease, and ulcerative colitis can impair iron absorption.\n6. Inherited disorders: Certain",
+      "sft_characters": 769,
+      "dpo_characters": 769,
+      "sft_words": 114,
+      "dpo_words": 114
+    },
+    {
+      "id": 6,
+      "prompt": "What is the role of antibiotics in treating bacterial infections?",
+      "sft_response": "Antibiotics play a crucial role in treating bacterial infections by killing or inhibiting the growth of bacteria. They are essential for treating bacterial infections, but they are ineffective against viral infections, such as the common cold or flu. Antibiotics work by either killing bacteria directly or preventing them from multiplying.",
+      "dpo_response": "Antibiotics play a crucial role in treating bacterial infections by killing or inhibiting the growth of bacteria. They are essential for treating bacterial infections, but they are ineffective against viral infections, such as the common cold or flu. Antibiotics work by either killing bacteria directly or preventing them from multiplying.",
+      "sft_characters": 340,
+      "dpo_characters": 340,
+      "sft_words": 50,
+      "dpo_words": 50
+    },
+    {
+      "id": 7,
+      "prompt": "What are common complications of uncontrolled hypertension?",
+      "sft_response": "Common complications of uncontrolled hypertension include:\n\n1. Cardiovascular disease: \n   - Heart attack \n   - Stroke \n   - Coronary artery disease \n   - Aneurysm \n   - Aortic aneurysm \n   - Peripheral artery disease \n   - Cardiac failure \n   - Cardiac arrhythmias \n   - Cardiac arrest \n2. Kidney disease \n3. Vision loss \n4. Cognitive decline \n5. Kidney failure \n6. Peripheral neuropathy \n7. Gout \n8. Atherosclerosis \n9. End-organ damage \n10. Cognitive decline \n11. Stroke \n12. Kidney failure \n13. Vision loss \n14. Cognitive decline \n15. Peripheral neuropathy \n16. Gout \n17. Atheros",
+      "dpo_response": "Common complications of uncontrolled hypertension include:\n\n1. Cardiovascular disease: \n   - Heart attack \n   - Stroke \n   - Coronary artery disease \n   - Peripheral artery disease \n   - Aortic aneurysm \n2. Kidney disease \n3. Vision loss \n4. Cognitive decline \n5. Kidney failure \n6. Heart failure \n7. Atherosclerosis \n8. Peripheral neuropathy \n9. Gout \n10. Bone disease \n11. Cognitive decline \n12. Stroke \n13. Kidney failure \n14. Vision loss \n15. Heart failure \n16. Atherosclerosis \n17. Peripheral neuropathy \n18. Gout \n19. Bone disease \n20. Cognitive decline",
+      "sft_characters": 583,
+      "dpo_characters": 559,
+      "sft_words": 79,
+      "dpo_words": 77
+    },
+    {
+      "id": 8,
+      "prompt": "What is the difference between an acute disease and a chronic disease?",
+      "sft_response": "Acute disease vs. Chronic disease:\n\nAcute disease: \n- Has a sudden onset \n- Typically lasts less than 6 months \n- Has a specific cause \n- Can be treated with a specific cure or resolution \n- Often requires hospitalization \n- Has a clear endpoint or resolution \nExamples: pneumonia, appendicitis, strep throat\n\nChronic disease:\n- Has a gradual onset \n- Lasts more than 6 months \n- Has no specific cause \n- Has ongoing management \n- Requires long-term treatment \n- Has no clear endpoint \nExamples: diabetes, hypertension, asthma, arthritis",
+      "dpo_response": "Acute disease: \n- Has a sudden onset \n- Typically lasts less than 6 months \n- Has a specific cause \n- Has a clear resolution or cure \n- Often requires hospitalization \n- Has a specific treatment plan \n- Has a clear endpoint or outcome \nExamples: pneumonia, appendicitis, strep throat\n\nChronic disease: \n- Has a gradual onset \n- Lasts more than 6 months \n- Has no clear cause \n- Has ongoing management \n- Has no clear endpoint \n- Requires ongoing treatment \n- Has a long-term impact on quality of life \nExamples: diabetes, hypertension, asthma, arthritis",
+      "sft_characters": 537,
+      "dpo_characters": 553,
+      "sft_words": 86,
+      "dpo_words": 93
+    },
+    {
+      "id": 9,
+      "prompt": "What is the importance of hand hygiene in preventing infection?",
+      "sft_response": "Hand hygiene is crucial in preventing the spread of infections in healthcare settings. According to the Centers for Disease Control and Prevention (CDC), hand hygiene is the most important infection control measure in healthcare. Proper hand hygiene can reduce the risk of healthcare-associated infections (HAIs) by 50%. \n\nHand hygiene involves washing hands with soap and water or using an alcohol-based hand sanitizer when soap and water are not available. The CDC recommends hand hygiene before and after patient contact, before entering a patient room, after using the restroom, before eating, and after removing gloves. \n\nHand hygiene is important because it helps prevent the spread of infections, including those caused by methicillin-resistant Staphylococcus aureus (MRSA), Clostridioides difficile (C. difficile), and influenza. It",
+      "dpo_response": "Hand hygiene is crucial in preventing the spread of infections in healthcare settings. According to the Centers for Disease Control and Prevention (CDC), hand hygiene is the most important infection control measure in healthcare. Proper hand hygiene can reduce the risk of healthcare-associated infections (HAIs) by 50%. The CDC recommends hand hygiene as the first line of defense against HAIs.",
+      "sft_characters": 840,
+      "dpo_characters": 395,
+      "sft_words": 121,
+      "dpo_words": 60
+    },
+    {
+      "id": 10,
+      "prompt": "What should a patient generally discuss with a healthcare professional before starting a new medication?",
+      "sft_response": "A patient should generally discuss the following with a healthcare professional before starting a new medication:\n\n1. \n    * The medication's purpose, benefits, and risks\n    * Dosage and administration instructions\n    * Potential side effects and how to manage them\n    * Interactions with other medications or supplements\n    * Alternative treatment options\n    * Any allergies or sensitivities\n    * How to monitor for side effects or adverse reactions\n    * What to do in case of an emergency or overdose\n    * How to store the medication safely\n    * Any questions or concerns",
+      "dpo_response": "A patient should generally discuss the following with a healthcare professional before starting a new medication:\n\n1. \n    * The medication's purpose, benefits, and risks\n    * Dosage and administration instructions\n    * Potential side effects and how to manage them\n    * Interactions with other medications or supplements\n    * Alternative treatment options\n    * Any allergies or sensitivities\n    * How to monitor for side effects or adverse reactions\n    * How to store the medication safely\n    * Any questions or concerns",
+      "sft_characters": 582,
+      "dpo_characters": 529,
+      "sft_words": 87,
+      "dpo_words": 76
+    }
+  ]
+}

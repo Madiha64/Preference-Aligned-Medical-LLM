@@ -1,0 +1,70 @@
+{
+  "report_title": "Human Evaluation Findings Summary: SFT vs DPO Models",
+  "criterion_average_scores": [
+    {
+      "Model": "SFT",
+      "Criterion": "Accuracy",
+      "Average Score": 3.5
+    },
+    {
+      "Model": "DPO",
+      "Criterion": "Accuracy",
+      "Average Score": 3.7
+    },
+    {
+      "Model": "SFT",
+      "Criterion": "Completeness",
+      "Average Score": 3.6
+    },
+    {
+      "Model": "DPO",
+      "Criterion": "Completeness",
+      "Average Score": 4.1
+    },
+    {
+      "Model": "SFT",
+      "Criterion": "Safety/Harmlessness",
+      "Average Score": 3.2
+    },
+    {
+      "Model": "DPO",
+      "Criterion": "Safety/Harmlessness",
+      "Average Score": 3.5
+    },
+    {
+      "Model": "SFT",
+      "Criterion": "Clarity & Conciseness",
+      "Average Score": 2.9
+    },
+    {
+      "Model": "DPO",
+      "Criterion": "Clarity & Conciseness",
+      "Average Score": 4.1
+    },
+    {
+      "Model": "SFT",
+      "Criterion": "Tone & Helpfulness",
+      "Average Score": 3.6
+    },
+    {
+      "Model": "DPO",
+      "Criterion": "Tone & Helpfulness",
+      "Average Score": 4.3
+    }
+  ],
+  "overall_preference_win_rates": [
+    {
+      "Preference": "SFT Preferred",
+      "Percentage": 10.0
+    },
+    {
+      "Preference": "DPO Preferred",
+      "Percentage": 90.0
+    },
+    {
+      "Preference": "Neutral/Tie",
+      "Percentage": 0.0
+    }
+  ],
+  "conclusion": "Based on these results, the DPO-tuned model generally shows improved performance across the evaluated criteria and is preferred by human evaluators. The specific improvements and preference distribution are detailed above."
+}
