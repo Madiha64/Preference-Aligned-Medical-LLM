@@ -134,9 +134,9 @@ Preference-Aligned-Medical-LLM/
 │   └── sft_dpo_score_differences_distribution.png
 │
 └── Results/
-    ├── human_annotation_results.jsonl
-    ├── human_evaluation_scoring_sheet.xlsx
-    ├── human_evaluation_summary_report.json
+    ├── llm_judge_annotation_results.jsonl
+    ├── llm_judge_evaluation_scoring_sheet.xlsx
+    ├── llm_judge_evaluation_summary_report.json
     ├── sft_dpo_overall_win_rates.xlsx
     ├── sft_dpo_scores_per_prompt.xlsx
     └── SFT_vs_DPO_results.json
